@@ -1,0 +1,9 @@
+*.db
+*.pem
+*.key
+*.env
+.env*
+memory/
+control/
+data/
+*.log
