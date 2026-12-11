@@ -26,6 +26,16 @@ python examples/mlb_alerts.py --game 824705 --replay   # replay a finished game'
 ```
 It uses the free, unofficial MLB Stats API, only reads data, and has no dependencies beyond Python 3. It's untested during the offseason; live mode will get its first real test in spring.
 
+## Baseball and NFL alerts
+- **Free.** No paid account or API key. You need Python 3 and an internet connection. A Windows .exe (no Python needed) is on the Releases page.
+- **Private.** The scripts only read free public score feeds (MLB's Stats API now; the NFL example will use ESPN's public scoreboard). They run on your computer, send nothing about you anywhere, and store nothing. The only traffic is the score request itself, which includes the team or date you asked for.
+- **Fragile.** These feeds are unofficial. They can change or break without warning.
+- **Try it:** `python examples/nfl_alerts.py` gives a team menu, then live alerts or a replay of the team's newest finished 2026 game (`--team DET --replay`).
+
+Not affiliated with MLB
+
+Not affiliated with the NFL
+
 ## Roadmap
 1. Sports alerts (baseball, basketball, hockey, then football, soccer, UFC, boxing)
 2. Interest picker and daily brief
@@ -34,6 +44,8 @@ It uses the free, unofficial MLB Stats API, only reads data, and has no dependen
 5. One-click installer and a plain-English setup guide
 
 ## Follow along
+Receipts From The Lab: https://github.com/receiptsfromthelab-cmyk
+
 Build log, videos and newsletter: coming soon.
 
 ## License
